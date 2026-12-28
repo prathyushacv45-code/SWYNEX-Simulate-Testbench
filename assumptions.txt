@@ -1,0 +1,12 @@
+SWYNEX TASK 3 – SIMULATE TESTBENCH
+
+1. All practice inputs are synthetic.
+2. Reset is assumed to be active HIGH.
+3. Enable is assumed to be active HIGH.
+4. Input A and Input B accept binary values (0 or 1).
+5. The design uses combinational logic.
+6. No clock input is included in the design.
+7. Output is HIGH only when Reset=0, Enable=1, Input_A=1 and Input_B=1.
+8. Missing and invalid inputs require separate validation.
+9. The original practice data must remain unchanged.
+10. Only simulation-supported results will be marked PASS.
