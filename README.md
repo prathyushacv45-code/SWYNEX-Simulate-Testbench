@@ -63,3 +63,9 @@ Assumptions and Limitations
 Conclusion
 
 The testbench is used to verify the digital controller by comparing expected and observed simulation outputs. 
+## Additional Validation Notes
+
+- All 16 binary input combinations passed simulation.
+- Unknown input propagation was tested using Verilog X values.
+- Missing CSV input and invalid binary CSV input are documented as data-quality checks.
+- These two data-quality checks require separate validation evidence and are not claimed as completed Verilog simulation tests.
